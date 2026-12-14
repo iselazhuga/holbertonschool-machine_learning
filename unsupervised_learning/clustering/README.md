@@ -13,3 +13,8 @@ Implementation of clustering algorithms with NumPy: K-means, Gaussian Mixture Mo
 | `5-pdf.py` | Calculates the probability density function of a Gaussian distribution |
 | `6-expectation.py` | Calculates the expectation step in the EM algorithm for a GMM |
 | `7-maximization.py` | Calculates the maximization step in the EM algorithm for a GMM |
+| `8-EM.py` | Performs the expectation maximization for a GMM |
+| `9-BIC.py` | Finds the best number of clusters for a GMM using the BIC |
+| `10-kmeans.py` | Performs K-means with scikit-learn |
+| `11-gmm.py` | Calculates a GMM with scikit-learn |
+| `12-agglomerative.py` | Performs agglomerative clustering with Ward linkage |
