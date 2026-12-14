@@ -41,15 +41,23 @@ def expectation_maximization(X, k, iterations=1000, tol=1e-5,
         return None, None, None, None, None
 
     pi, m, S = initialize(X, k)
+    if pi is None:
+        return None, None, None, None, None
     g, log_l = expectation(X, pi, m, S)
+    if g is None:
+        return None, None, None, None, None
     i = 0
     for i in range(iterations):
         if verbose and i % 10 == 0:
             print('Log Likelihood after {} iterations: {}'.format(
                 i, log_l.round(5)))
         pi, m, S = maximization(X, g)
+        if pi is None:
+            return None, None, None, None, None
         prev_l = log_l
         g, log_l = expectation(X, pi, m, S)
+        if g is None:
+            return None, None, None, None, None
         if abs(log_l - prev_l) <= tol:
             break
     if verbose:
